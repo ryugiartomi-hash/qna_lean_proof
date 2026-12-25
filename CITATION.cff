@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it as below."
+authors:
+- family-names: "Giartomi"
+  given-names: "Ryu Pratama"
+  orcid: "https://orcid.org/0009-0008-6023-3232"
+title: "qna_lean_proof: Core Lean 4 Formalization of the Quantum Nomological Argument"
+version: 1.0.0
+doi: "10.5281/zenodo.25622546"
+date-released: 2026-12-25
+url: "https://github.com/ryugiartomi-hash/qna_lean_proof"
+repository-code: "https://github.com/ryugiartomi-hash/qna_lean_proof"

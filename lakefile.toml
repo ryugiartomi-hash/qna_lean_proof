@@ -1,0 +1,6 @@
+name = "qna"
+version = "0.1.0"
+defaultTargets = ["QNA"]
+
+[[lean_lib]]
+name = "QNA"
